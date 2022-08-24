@@ -18,6 +18,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; `repeatUntil: String, ["Forever", "Until a particular date", "For a number of events"]` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; `repeatUntilDate : Instant,` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; `repeatUntilNumberOfEvents : Int,` <br>
+&nbsp;&nbsp;&nbsp;&nbsp; `repeatedEventCounts : Int,` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; `cancelled : Boolean,` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; `cancelledOn : Instant,` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; `completed : Boolean,` <br>
