@@ -2,6 +2,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; `noteId : Long,` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; `title : String,` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; `content : String,` <br>
+&nbsp;&nbsp;&nbsp;&nbsp; `folderId : Long?,` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; `archived : Boolean,` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; `archivedOn : Instant,` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; `color : Int,` <br>
@@ -25,3 +26,16 @@
 &nbsp;&nbsp;&nbsp;&nbsp; `createdOn : Instant,` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; `updatedOn : Instant` <br>
 `}`
+ <br>
+ <br>
+`Object : NotesFolder {` <br>
+&nbsp;&nbsp;&nbsp;&nbsp; `folderId : Long,` <br>
+&nbsp;&nbsp;&nbsp;&nbsp; `title : String,` <br>
+&nbsp;&nbsp;&nbsp;&nbsp; `description : String,` <br>
+&nbsp;&nbsp;&nbsp;&nbsp; `notesIdList : ArrayList<Long>,` <br>
+&nbsp;&nbsp;&nbsp;&nbsp; `archived : Boolean,` <br>
+&nbsp;&nbsp;&nbsp;&nbsp; `archivedOn : Instant,` <br>
+&nbsp;&nbsp;&nbsp;&nbsp; `color : Int,` <br>
+&nbsp;&nbsp;&nbsp;&nbsp; `createdOn : Instant,` <br>
+&nbsp;&nbsp;&nbsp;&nbsp; `updatedOn : Instant,` <br>
+`}` <br>
